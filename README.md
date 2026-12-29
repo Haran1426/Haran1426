@@ -6,7 +6,7 @@
 
 피드백을 정확히 이해하고, 적극적인 공유와 소통을 통해 문제를 해결해 나가는 개발자입니다!
 
-📱 [마감일과 준비물을 관리하는 ‘챙김’ · Android 비공개 테스터 12명 사전 모집](https://haran1426.github.io/test.html)
+📱 [마감일과 준비물을 관리하는 ‘챙김’ · Google Play 비공개 테스터 12명 모집 중](https://haran1426.github.io/test.html)
 
 </div>
 
